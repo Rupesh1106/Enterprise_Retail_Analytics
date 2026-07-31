@@ -1,7 +1,6 @@
 # Enterprise Retail Analytics & Strategic Decision Support System
 
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
-![License MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status Complete](https://img.shields.io/badge/Status-Complete-success.svg)
 
 ## 📋 Project Overview
