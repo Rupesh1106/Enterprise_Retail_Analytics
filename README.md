@@ -94,10 +94,3 @@ Enterprise_Retail_Analytics/
 
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome. Feel free to check the issues page.
-
-## 📄 License
-This project is licensed under the MIT License.
-
-## 👤 Author
-**Analytics Consulting Team**
-- Lead Consultant / Data Scientist
